@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Nishant-2700/leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0202-happy-number](https://github.com/Nishant-2700/leetcode/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/Nishant-2700/leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Nishant-2700/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Nishant-2700/leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0020-valid-parentheses](https://github.com/Nishant-2700/leetcode/tree/master/0020-valid-parentheses) |
 | [0392-is-subsequence](https://github.com/Nishant-2700/leetcode/tree/master/0392-is-subsequence) |
 | [0409-longest-palindrome](https://github.com/Nishant-2700/leetcode/tree/master/0409-longest-palindrome) |
@@ -136,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Nishant-2700/leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0322-coin-change](https://github.com/Nishant-2700/leetcode/tree/master/0322-coin-change) |
 | [0338-counting-bits](https://github.com/Nishant-2700/leetcode/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/Nishant-2700/leetcode/tree/master/0392-is-subsequence) |
@@ -184,4 +187,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/Nishant-2700/leetcode/tree/master/0322-coin-change) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/Nishant-2700/leetcode/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
