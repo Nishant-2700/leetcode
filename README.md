@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Nishant-2700/leetcode/tree/master/0033-search-in-rotated-sorted-array) |
+| [0046-permutations](https://github.com/Nishant-2700/leetcode/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/Nishant-2700/leetcode/tree/master/0078-subsets) |
 | [0204-count-primes](https://github.com/Nishant-2700/leetcode/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/Nishant-2700/leetcode/tree/master/0268-missing-number) |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0046-permutations](https://github.com/Nishant-2700/leetcode/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/Nishant-2700/leetcode/tree/master/0078-subsets) |
 ## Database
 |  |
